@@ -1,0 +1,1 @@
+{readdirSync:d,readFileSync:r,writeFileSync:w}=require('fs');i=d('/input')[0];w('/output/'+i.slice(0,-2)+'out',(r('/input/'+i)+'').match(/[A-Z]+/g).map(s=>s.replace(/(.)\1*/g,m=>m.length+m[0])).join('\n'))
